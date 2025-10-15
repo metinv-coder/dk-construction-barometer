@@ -1,0 +1,4 @@
+kommune_kode,kommune_navn,wkt
+0101,Alpha Kommune,"MULTIPOLYGON(((12.0 55.6, 12.1 55.6, 12.1 55.7, 12.0 55.7, 12.0 55.6)))"
+0102,Beta Kommune,"MULTIPOLYGON(((12.2 55.6, 12.3 55.6, 12.3 55.7, 12.2 55.7, 12.2 55.6)))"
+0103,Gamma Kommune,"MULTIPOLYGON(((12.4 55.6, 12.5 55.6, 12.5 55.7, 12.4 55.7, 12.4 55.6)))"

@@ -1,0 +1,6 @@
+tender_id,source,title,buyer_name,buyer_orgno,cpv_codes,procedure,estimated_value_dkk,currency,date_published,date_deadline,place_raw,kommune_kode,kommune_navn,lon,lat,notice_url,lot_count,is_framework
+TED-2025-0001,TED,New school building,Alpha Kommune,,"{45000000,45210000}",Open,120000000,DKK,2025-07-01,2025-08-01,Alpha,0101,Alpha Kommune,12.05,55.65,https://example.com/ted/0001,1,False
+UDBUD-2025-0002,UDBUDDK,Road resurfacing framework,Beta Kommune,,"{45233141,45233142}",Restricted,75000000,DKK,2025-07-15,2025-08-15,Beta,0102,Beta Kommune,12.25,55.65,https://example.com/udbud/0002,2,True
+TED-2025-0003,TED,Wastewater plant upgrade,Gamma Kommune,,"{45252127,71000000}",Open,34000000,DKK,2025-08-10,2025-09-01,Gamma,0103,Gamma Kommune,12.45,55.65,https://example.com/ted/0003,1,False
+UDBUD-2025-0004,UDBUDDK,Bridge maintenance,Alpha Kommune,,{45221100},Open,9000000,DKK,2025-09-05,2025-09-25,Alpha,0101,Alpha Kommune,12.06,55.66,https://example.com/udbud/0004,1,False
+TED-2025-0005,TED,District heating expansion,Beta Kommune,,"{45232140,71000000}",Open,52000000,DKK,2025-09-20,2025-10-20,Beta,0102,Beta Kommune,12.28,55.66,https://example.com/ted/0005,1,False

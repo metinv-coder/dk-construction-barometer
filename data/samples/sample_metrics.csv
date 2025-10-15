@@ -1,0 +1,4 @@
+window_label,level,ref_code,ref_name,date_generated,tender_count,total_value_dkk,avg_value_dkk
+90d,kommune,0101,Alpha Kommune,2025-10-01,2,129000000,64500000
+90d,kommune,0102,Beta Kommune,2025-10-01,2,127000000,63500000
+90d,kommune,0103,Gamma Kommune,2025-10-01,1,34000000,34000000
