@@ -1,10 +1,12 @@
 # api/main.py
 from fastapi import FastAPI, Query
+from fastapi.staticfiles import StaticFiles 
 import psycopg2
 import os
 import json
 
 app = FastAPI(title="DK Construction Barometer API")
+app.mount("/web", StaticFiles(directory="web", html=True), name="web")
 
 # Database connection details (match docker-compose)
 DB_NAME = os.getenv("PGDATABASE", "barometer")
